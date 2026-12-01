@@ -1,6 +1,43 @@
 {
-  "generated": "2026-11-26T12:37:56Z",
+  "generated": "2026-12-01T22:39:06Z",
   "projects": [
+    {
+      "name": "36Wallpapers",
+      "description": "Fond d'écran animé pour Windows avec capture d'écran et replay (F9) : vidéos, GIF et images sur plusieurs écrans, pause intelligente, éditeur d'effets en direct, HDR10. Sans compte ni connexion internet. En français, réalisé avec Claude.",
+      "language": "Rust",
+      "topics": [
+        "animated-wallpaper",
+        "ffmpeg",
+        "french",
+        "hdr",
+        "live-wallpaper",
+        "offline",
+        "replay",
+        "rust",
+        "screen-recorder",
+        "wallpaper",
+        "wgpu",
+        "windows"
+      ],
+      "url": "https://github.com/36txXnxTrGXgSH/36Wallpapers",
+      "homepage": "https://36txxnxtrgxgsh.github.io/36Wallpapers/",
+      "updated": "2026-12-01T16:50:26Z",
+      "branch": "main",
+      "stars": 0,
+      "watchers": 0,
+      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Wallpapers/main/docs/images/01-accueil.png",
+      "release": {
+        "tag": "v1.0.0",
+        "files": [
+          {
+            "platform": "windows",
+            "file": "36Wallpapers-1.0.0.msi",
+            "size": 62644224,
+            "url": "https://github.com/36txXnxTrGXgSH/36Wallpapers/releases/download/v1.0.0/36Wallpapers-1.0.0.msi"
+          }
+        ]
+      }
+    },
     {
       "name": "36Screenlink",
       "description": "Écran étendu Android pour Windows, en USB et Wi-Fi : un vrai moniteur, avec tactile, clavier et stylet. En français, réalisé avec Claude.",
@@ -14,25 +51,25 @@
       ],
       "url": "https://github.com/36txXnxTrGXgSH/36Screenlink",
       "homepage": "https://36txxnxtrgxgsh.github.io/36Screenlink/",
-      "updated": "2026-11-23T22:31:38Z",
+      "updated": "2026-11-30T20:51:06Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
       "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Screenlink/main/docs/images/01-accueil.png",
       "release": {
-        "tag": "v2.0.1",
+        "tag": "v2.1.0",
         "files": [
           {
             "platform": "windows",
             "file": "36Screenlink-Setup.exe",
-            "size": 2329351,
-            "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.0.1/36Screenlink-Setup.exe"
+            "size": 2328071,
+            "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.1.0/36Screenlink-Setup.exe"
           },
           {
             "platform": "android",
             "file": "36Screenlink.apk",
             "size": 139114,
-            "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.0.1/36Screenlink.apk"
+            "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.1.0/36Screenlink.apk"
           }
         ]
       }
