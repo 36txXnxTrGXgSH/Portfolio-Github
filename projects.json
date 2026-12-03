@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T22:39:06Z",
+  "generated": "2026-12-03T03:49:50Z",
   "projects": [
     {
       "name": "36Wallpapers",
@@ -21,19 +21,19 @@
       ],
       "url": "https://github.com/36txXnxTrGXgSH/36Wallpapers",
       "homepage": "https://36txxnxtrgxgsh.github.io/36Wallpapers/",
-      "updated": "2026-12-01T16:50:26Z",
+      "updated": "2026-12-02T16:17:13Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
       "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Wallpapers/main/docs/images/01-accueil.png",
       "release": {
-        "tag": "v1.0.0",
+        "tag": "v1.0.1",
         "files": [
           {
             "platform": "windows",
-            "file": "36Wallpapers-1.0.0.msi",
-            "size": 62644224,
-            "url": "https://github.com/36txXnxTrGXgSH/36Wallpapers/releases/download/v1.0.0/36Wallpapers-1.0.0.msi"
+            "file": "36Wallpapers-1.0.1.msi",
+            "size": 62652416,
+            "url": "https://github.com/36txXnxTrGXgSH/36Wallpapers/releases/download/v1.0.1/36Wallpapers-1.0.1.msi"
           }
         ]
       }
