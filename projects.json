@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T03:49:50Z",
+  "generated": "2026-12-13T19:05:54Z",
   "projects": [
     {
       "name": "36Wallpapers",
@@ -51,25 +51,25 @@
       ],
       "url": "https://github.com/36txXnxTrGXgSH/36Screenlink",
       "homepage": "https://36txxnxtrgxgsh.github.io/36Screenlink/",
-      "updated": "2026-11-30T20:51:06Z",
+      "updated": "2026-12-13T09:58:31Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
       "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Screenlink/main/docs/images/01-accueil.png",
       "release": {
-        "tag": "v2.1.0",
+        "tag": "v2.2.1",
         "files": [
           {
             "platform": "windows",
             "file": "36Screenlink-Setup.exe",
-            "size": 2328071,
-            "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.1.0/36Screenlink-Setup.exe"
+            "size": 2328727,
+            "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.2.1/36Screenlink-Setup.exe"
           },
           {
             "platform": "android",
             "file": "36Screenlink.apk",
             "size": 139114,
-            "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.1.0/36Screenlink.apk"
+            "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.2.1/36Screenlink.apk"
           }
         ]
       }
