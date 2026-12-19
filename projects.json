@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T19:05:54Z",
+  "generated": "2026-12-19T22:52:13Z",
   "projects": [
     {
       "name": "36Wallpapers",
@@ -177,19 +177,19 @@
       "topics": [],
       "url": "https://github.com/36txXnxTrGXgSH/36Note",
       "homepage": "https://36txxnxtrgxgsh.github.io/36Note/",
-      "updated": "2026-10-20T06:06:17Z",
+      "updated": "2026-12-19T22:50:32Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
       "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Note/main/docs/images/01-accueil.png",
       "release": {
-        "tag": "v1.25",
+        "tag": "v1.26",
         "files": [
           {
             "platform": "android",
-            "file": "36Note-1.25.apk",
-            "size": 2320033,
-            "url": "https://github.com/36txXnxTrGXgSH/36Note/releases/download/v1.25/36Note-1.25.apk"
+            "file": "36Note-1.26.apk",
+            "size": 2353769,
+            "url": "https://github.com/36txXnxTrGXgSH/36Note/releases/download/v1.26/36Note-1.26.apk"
           }
         ]
       }
