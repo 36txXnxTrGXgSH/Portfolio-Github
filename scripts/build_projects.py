@@ -54,34 +54,38 @@ def exists(url):
         return False
 
 
-def pick_files(assets):
-    """Un fichier par plateforme présente dans la release ; pour une même plateforme,
-    l'installateur passe avant le portable. Sans installable : le premier fichier."""
-    def entry(a, platform):
-        return {"platform": platform, "file": a["name"], "size": a["size"], "url": a["browser_download_url"]}
+def pick_files(releases):
+    """Un fichier par plateforme, pris dans la release la plus récente qui en contient un :
+    un projet peut publier chaque plateforme dans sa propre série de releases
+    (ex. 36Note : v1.26 pour Android, windows-v0.1.1 pour Windows).
+    Pour une même plateforme, l'installateur passe avant le portable.
+    Sans aucun installable : le premier fichier de la release la plus récente."""
+    def entry(release, a, platform):
+        return {"platform": platform, "tag": release["tag_name"], "file": a["name"],
+                "size": a["size"], "url": a["browser_download_url"]}
 
     files = []
     for platform, extensions in PLATFORMS.items():
-        matching = [a for a in assets if a["name"].lower().endswith(extensions)]
-        setup = [a for a in matching if "setup" in a["name"].lower() or "install" in a["name"].lower()]
-        if matching:
-            files.append(entry((setup or matching)[0], platform))
-    if not files and assets:
-        files.append(entry(assets[0], None))
+        for release in releases:
+            matching = [a for a in release["assets"] if a["name"].lower().endswith(extensions)]
+            if matching:
+                setup = [a for a in matching if "setup" in a["name"].lower() or "install" in a["name"].lower()]
+                files.append(entry(release, (setup or matching)[0], platform))
+                break
+    if not files:
+        first = next((r for r in releases if r["assets"]), None)
+        if first:
+            files.append(entry(first, first["assets"][0], None))
     return files
 
 
-def latest_release(name):
-    try:
-        data = api(f"/repos/{USER}/{name}/releases/latest")
-    except urllib.error.HTTPError as e:
-        if e.code == 404:  # pas de release : la page proposera le .zip du code
-            return None
-        raise
-    files = pick_files(data.get("assets") or [])
-    if not files:
-        return None
-    return {"tag": data["tag_name"], "files": files}
+def release_files(name):
+    """Fichiers à télécharger, ou None si le projet n'a aucune release publiée
+    (la page proposera alors le .zip du code)."""
+    releases = [r for r in api(f"/repos/{USER}/{name}/releases?per_page=30")
+                if not r["draft"] and not r["prerelease"]]
+    releases.sort(key=lambda r: r["published_at"] or "", reverse=True)
+    return pick_files(releases) or None
 
 
 def preview_image(name, branch):
@@ -111,9 +115,10 @@ def main():
             "stars": r["stargazers_count"],
             "watchers": details["subscribers_count"],
             "image": preview_image(name, branch),
-            "release": latest_release(name),
+            "files": release_files(name),
         })
-        print(f"{name}: {(projects[-1]['release'] or {}).get('tag', 'pas de release')}", file=sys.stderr)
+        print(f"{name}: {', '.join(f['tag'] + ' ' + f['file'] for f in projects[-1]['files'] or []) or 'pas de release'}",
+              file=sys.stderr)
 
     # "generated" ne change le fichier que si les projets ont changé, pour éviter un commit par jour
     previous = json.loads(OUTPUT.read_text(encoding="utf-8")) if OUTPUT.exists() else {}

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T10:08:58Z",
+  "generated": "2026-12-20T13:30:45Z",
   "projects": [
     {
       "name": "36Note",
@@ -13,17 +13,22 @@
       "stars": 0,
       "watchers": 0,
       "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Note/main/docs/images/01-accueil.png",
-      "release": {
-        "tag": "v1.26",
-        "files": [
-          {
-            "platform": "android",
-            "file": "36Note-1.26.apk",
-            "size": 2353769,
-            "url": "https://github.com/36txXnxTrGXgSH/36Note/releases/download/v1.26/36Note-1.26.apk"
-          }
-        ]
-      }
+      "files": [
+        {
+          "platform": "windows",
+          "tag": "windows-v0.1.1",
+          "file": "36Note-Setup-0.1.1.exe",
+          "size": 21427200,
+          "url": "https://github.com/36txXnxTrGXgSH/36Note/releases/download/windows-v0.1.1/36Note-Setup-0.1.1.exe"
+        },
+        {
+          "platform": "android",
+          "tag": "v1.26",
+          "file": "36Note-1.26.apk",
+          "size": 2353769,
+          "url": "https://github.com/36txXnxTrGXgSH/36Note/releases/download/v1.26/36Note-1.26.apk"
+        }
+      ]
     },
     {
       "name": "36Wallpapers",
@@ -50,17 +55,15 @@
       "stars": 0,
       "watchers": 0,
       "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Wallpapers/main/docs/images/01-accueil.png",
-      "release": {
-        "tag": "v1.0.1",
-        "files": [
-          {
-            "platform": "windows",
-            "file": "36Wallpapers-1.0.1.msi",
-            "size": 62652416,
-            "url": "https://github.com/36txXnxTrGXgSH/36Wallpapers/releases/download/v1.0.1/36Wallpapers-1.0.1.msi"
-          }
-        ]
-      }
+      "files": [
+        {
+          "platform": "windows",
+          "tag": "v1.0.1",
+          "file": "36Wallpapers-1.0.1.msi",
+          "size": 62652416,
+          "url": "https://github.com/36txXnxTrGXgSH/36Wallpapers/releases/download/v1.0.1/36Wallpapers-1.0.1.msi"
+        }
+      ]
     },
     {
       "name": "36Screenlink",
@@ -80,23 +83,22 @@
       "stars": 0,
       "watchers": 0,
       "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Screenlink/main/docs/images/01-accueil.png",
-      "release": {
-        "tag": "v2.2.1",
-        "files": [
-          {
-            "platform": "windows",
-            "file": "36Screenlink-Setup.exe",
-            "size": 2328727,
-            "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.2.1/36Screenlink-Setup.exe"
-          },
-          {
-            "platform": "android",
-            "file": "36Screenlink.apk",
-            "size": 139114,
-            "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.2.1/36Screenlink.apk"
-          }
-        ]
-      }
+      "files": [
+        {
+          "platform": "windows",
+          "tag": "v2.2.1",
+          "file": "36Screenlink-Setup.exe",
+          "size": 2328727,
+          "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.2.1/36Screenlink-Setup.exe"
+        },
+        {
+          "platform": "android",
+          "tag": "v2.2.1",
+          "file": "36Screenlink.apk",
+          "size": 139114,
+          "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.2.1/36Screenlink.apk"
+        }
+      ]
     },
     {
       "name": "36Board",
@@ -117,17 +119,15 @@
       "stars": 0,
       "watchers": 0,
       "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Board/main/docs/images/01-accueil.png",
-      "release": {
-        "tag": "v1.15",
-        "files": [
-          {
-            "platform": "android",
-            "file": "36Board-1.15.apk",
-            "size": 1789978,
-            "url": "https://github.com/36txXnxTrGXgSH/36Board/releases/download/v1.15/36Board-1.15.apk"
-          }
-        ]
-      }
+      "files": [
+        {
+          "platform": "android",
+          "tag": "v1.15",
+          "file": "36Board-1.15.apk",
+          "size": 1789978,
+          "url": "https://github.com/36txXnxTrGXgSH/36Board/releases/download/v1.15/36Board-1.15.apk"
+        }
+      ]
     },
     {
       "name": "36Frame",
@@ -153,17 +153,15 @@
       "stars": 0,
       "watchers": 0,
       "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Frame/main/docs/images/01-accueil.png",
-      "release": {
-        "tag": "v1.2.2",
-        "files": [
-          {
-            "platform": "windows",
-            "file": "36Frame-Setup-1.2.2.exe",
-            "size": 23751683,
-            "url": "https://github.com/36txXnxTrGXgSH/36Frame/releases/download/v1.2.2/36Frame-Setup-1.2.2.exe"
-          }
-        ]
-      }
+      "files": [
+        {
+          "platform": "windows",
+          "tag": "v1.2.2",
+          "file": "36Frame-Setup-1.2.2.exe",
+          "size": 23751683,
+          "url": "https://github.com/36txXnxTrGXgSH/36Frame/releases/download/v1.2.2/36Frame-Setup-1.2.2.exe"
+        }
+      ]
     },
     {
       "name": "36FileManager",
@@ -182,17 +180,15 @@
       "stars": 0,
       "watchers": 0,
       "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36FileManager/main/docs/images/01-accueil.png",
-      "release": {
-        "tag": "v2.6.2",
-        "files": [
-          {
-            "platform": "android",
-            "file": "36FileManager-2.6.2.apk",
-            "size": 17905690,
-            "url": "https://github.com/36txXnxTrGXgSH/36FileManager/releases/download/v2.6.2/36FileManager-2.6.2.apk"
-          }
-        ]
-      }
+      "files": [
+        {
+          "platform": "android",
+          "tag": "v2.6.2",
+          "file": "36FileManager-2.6.2.apk",
+          "size": 17905690,
+          "url": "https://github.com/36txXnxTrGXgSH/36FileManager/releases/download/v2.6.2/36FileManager-2.6.2.apk"
+        }
+      ]
     },
     {
       "name": "36Music",
@@ -215,17 +211,15 @@
       "stars": 0,
       "watchers": 0,
       "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Music/main/docs/images/01-accueil.png",
-      "release": {
-        "tag": "v5.4",
-        "files": [
-          {
-            "platform": "android",
-            "file": "36Music-5.4.apk",
-            "size": 3081731,
-            "url": "https://github.com/36txXnxTrGXgSH/36Music/releases/download/v5.4/36Music-5.4.apk"
-          }
-        ]
-      }
+      "files": [
+        {
+          "platform": "android",
+          "tag": "v5.4",
+          "file": "36Music-5.4.apk",
+          "size": 3081731,
+          "url": "https://github.com/36txXnxTrGXgSH/36Music/releases/download/v5.4/36Music-5.4.apk"
+        }
+      ]
     }
   ]
 }

@@ -339,6 +339,9 @@
   }
   .btn-primary:hover { box-shadow: 0 10px 26px rgba(26, 118, 192, 0.5); }
   .btn-primary small { font-weight: 600; opacity: 0.85; }
+  /* Libellé sur une ligne, nom du fichier en dessous */
+  .btn-text { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.25; min-width: 0; }
+  .btn-text small { font-size: 0.78rem; overflow-wrap: anywhere; }
   .btn-ghost {
     flex: 1 1 0;
     color: var(--ink);
@@ -457,13 +460,14 @@
     return (clean.slice(0, 2) || "?").toUpperCase();
   };
 
-  // Catégorie : d'abord les topics GitHub, puis la plateforme du premier fichier de la release
+  // Catégories : celles des topics GitHub, plus chaque plateforme pour laquelle un fichier est
+  // téléchargeable ; un projet multiplateforme (ex. 36Note Android + Windows) figure dans chacune
   function categorize(p) {
     const topics = (p.topics || []).map(t => t.toLowerCase());
-    for (const id of ["android", "windows", "navigateur"]) {
-      if (topics.some(t => TOPIC_MAP[id].includes(t))) return id;
-    }
-    return (p.release && p.release.files[0].platform) || "autre";
+    const cats = new Set(["android", "windows", "navigateur"]
+      .filter(id => topics.some(t => TOPIC_MAP[id].includes(t))));
+    (p.files || []).forEach(f => f.platform && cats.add(f.platform));
+    return cats.size ? [...cats] : ["autre"];
   }
 
   // Image choisie par le script, puis la carte d'aperçu GitHub, qui existe toujours
@@ -485,22 +489,23 @@
     if (img.naturalHeight > img.naturalWidth * 1.2) img.classList.add("portrait");
   }
 
-  function card(p) {
-    const meta = [p.language, p.release && p.release.tag, "Mis à jour le " + fmtDate(p.updated)]
+  function card(p, section) {
+    // Version dans l'en-tête seulement si tous les fichiers en partagent une ; sinon le nom
+    // de chaque fichier la donne (ex. 36Note-1.26.apk et 36Note-Setup-0.1.1.exe)
+    const tags = [...new Set((p.files || []).map(f => f.tag))];
+    const meta = [p.language, tags.length === 1 && tags[0], "Mis à jour le " + fmtDate(p.updated)]
       .filter(Boolean).map(m => `<span>${esc(m)}</span>`).join("");
 
     // Un bouton par plateforme (ex. 36Screenlink : .exe pour le PC + .apk pour le téléphone),
-    // celui de la catégorie du projet en premier
-    const files = p.release
-      ? [...p.release.files].sort((a, b) => (b.platform === p.category) - (a.platform === p.category))
-      : [];
+    // celui de la catégorie affichée en premier
+    const files = [...(p.files || [])].sort((a, b) => (b.platform === section) - (a.platform === section));
     const platformLabel = id => (CATEGORIES.find(c => c.id === id) || {}).label;
     const download = files.length
       ? files.map(f => `<a class="btn btn-primary" href="${esc(f.url)}" download>
-           ${ICONS.download} Télécharger${files.length > 1 && f.platform ? " pour " + esc(platformLabel(f.platform)) : ""}
-           <small>${esc(f.file)} · ${fmtSize(f.size)}</small></a>`).join("")
+           ${ICONS.download}<span class="btn-text">Télécharger${files.length > 1 && f.platform ? " pour " + esc(platformLabel(f.platform)) : ""}
+           <small>${esc(f.file)} · ${fmtSize(f.size)}</small></span></a>`).join("")
       : `<a class="btn btn-primary" href="${esc(p.url)}/archive/refs/heads/${esc(p.branch || "main")}.zip">
-           ${ICONS.download} Télécharger <small>code source .zip</small></a>`;
+           ${ICONS.download}<span class="btn-text">Télécharger <small>code source .zip</small></span></a>`;
 
     const site = p.homepage
       ? `<a class="btn btn-ghost" href="${esc(p.homepage)}" target="_blank" rel="noopener">${ICONS.globe} Site</a>`
@@ -545,8 +550,8 @@
   }
 
   function render(projects) {
-    projects.forEach(p => { p.category = categorize(p); });
-    const byCat = id => projects.filter(p => p.category === id);
+    projects.forEach(p => { p.categories = categorize(p); });
+    const byCat = id => projects.filter(p => p.categories.includes(id));
 
     document.getElementById("count").textContent =
       projects.length + (projects.length > 1 ? " projets" : " projet");
@@ -557,7 +562,7 @@
         <section class="category" data-cat="${c.id}" aria-labelledby="t-${c.id}">
           <h2 class="category-title" id="t-${c.id}">${c.icon} ${c.label} <span class="n">${list.length}</span></h2>
           ${list.length
-            ? `<div class="grid">${list.map(card).join("")}</div>`
+            ? `<div class="grid">${list.map(p => card(p, c.id)).join("")}</div>`
             : `<div class="empty-cat glass">Aucun projet dans cette catégorie pour le moment.</div>`}
         </section>`;
     }).join("");
