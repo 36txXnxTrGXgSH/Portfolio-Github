@@ -1,6 +1,30 @@
 {
-  "generated": "2026-12-19T22:52:13Z",
+  "generated": "2026-12-20T10:08:58Z",
   "projects": [
+    {
+      "name": "36Note",
+      "description": "Bloc-notes chiffré pour Android et Windows (Rust natif), synchronisés entre eux — en français, réalisé avec Claude",
+      "language": "Rust",
+      "topics": [],
+      "url": "https://github.com/36txXnxTrGXgSH/36Note",
+      "homepage": "https://36txxnxtrgxgsh.github.io/36Note/",
+      "updated": "2026-12-20T00:23:42Z",
+      "branch": "main",
+      "stars": 0,
+      "watchers": 0,
+      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Note/main/docs/images/01-accueil.png",
+      "release": {
+        "tag": "v1.26",
+        "files": [
+          {
+            "platform": "android",
+            "file": "36Note-1.26.apk",
+            "size": 2353769,
+            "url": "https://github.com/36txXnxTrGXgSH/36Note/releases/download/v1.26/36Note-1.26.apk"
+          }
+        ]
+      }
+    },
     {
       "name": "36Wallpapers",
       "description": "Fond d'écran animé pour Windows avec capture d'écran et replay (F9) : vidéos, GIF et images sur plusieurs écrans, pause intelligente, éditeur d'effets en direct, HDR10. Sans compte ni connexion internet. En français, réalisé avec Claude.",
@@ -166,30 +190,6 @@
             "file": "36FileManager-2.6.2.apk",
             "size": 17905690,
             "url": "https://github.com/36txXnxTrGXgSH/36FileManager/releases/download/v2.6.2/36FileManager-2.6.2.apk"
-          }
-        ]
-      }
-    },
-    {
-      "name": "36Note",
-      "description": "Bloc-notes Android chiffré, consultable depuis le navigateur d'un PC — en français, réalisé avec Claude",
-      "language": "Kotlin",
-      "topics": [],
-      "url": "https://github.com/36txXnxTrGXgSH/36Note",
-      "homepage": "https://36txxnxtrgxgsh.github.io/36Note/",
-      "updated": "2026-12-19T22:50:32Z",
-      "branch": "main",
-      "stars": 0,
-      "watchers": 0,
-      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Note/main/docs/images/01-accueil.png",
-      "release": {
-        "tag": "v1.26",
-        "files": [
-          {
-            "platform": "android",
-            "file": "36Note-1.26.apk",
-            "size": 2353769,
-            "url": "https://github.com/36txXnxTrGXgSH/36Note/releases/download/v1.26/36Note-1.26.apk"
           }
         ]
       }
