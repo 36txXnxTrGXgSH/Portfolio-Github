@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T11:49:45Z",
+  "generated": "2026-12-22T11:37:41Z",
   "projects": [
     {
       "name": "36Note",
@@ -8,7 +8,7 @@
       "topics": [],
       "url": "https://github.com/36txXnxTrGXgSH/36Note",
       "homepage": "https://36txxnxtrgxgsh.github.io/36Note/",
-      "updated": "2026-12-21T01:13:44Z",
+      "updated": "2026-12-22T11:08:08Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
@@ -16,17 +16,17 @@
       "files": [
         {
           "platform": "windows",
-          "tag": "windows-v0.1.3",
-          "file": "36Note-Setup-0.1.3.exe",
-          "size": 21609472,
-          "url": "https://github.com/36txXnxTrGXgSH/36Note/releases/download/windows-v0.1.3/36Note-Setup-0.1.3.exe"
+          "tag": "windows-v0.1.6",
+          "file": "36Note-Setup-0.1.6.exe",
+          "size": 22566400,
+          "url": "https://github.com/36txXnxTrGXgSH/36Note/releases/download/windows-v0.1.6/36Note-Setup-0.1.6.exe"
         },
         {
           "platform": "android",
-          "tag": "v1.26",
-          "file": "36Note-1.26.apk",
-          "size": 2353769,
-          "url": "https://github.com/36txXnxTrGXgSH/36Note/releases/download/v1.26/36Note-1.26.apk"
+          "tag": "v1.27",
+          "file": "36Note-1.27.apk",
+          "size": 2396325,
+          "url": "https://github.com/36txXnxTrGXgSH/36Note/releases/download/v1.27/36Note-1.27.apk"
         }
       ]
     },
