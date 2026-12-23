@@ -1,6 +1,39 @@
 {
-  "generated": "2026-12-22T11:37:41Z",
+  "generated": "2026-12-23T11:29:01Z",
   "projects": [
+    {
+      "name": "36VLCReSkin",
+      "description": "Interface légère, transparente et tactile pour VLC sous Windows : utilise le moteur du VLC déjà installé. Barre flottante, gestes tactiles, sans compte ni statistiques. En français, réalisé avec Claude.",
+      "language": "C#",
+      "topics": [
+        "csharp",
+        "french",
+        "libvlc",
+        "media-player",
+        "skin",
+        "touch",
+        "video-player",
+        "vlc",
+        "windows",
+        "wpf"
+      ],
+      "url": "https://github.com/36txXnxTrGXgSH/36VLCReSkin",
+      "homepage": "https://36txxnxtrgxgsh.github.io/36VLCReSkin/",
+      "updated": "2026-12-22T13:49:48Z",
+      "branch": "main",
+      "stars": 0,
+      "watchers": 0,
+      "image": null,
+      "files": [
+        {
+          "platform": null,
+          "tag": "v1.0.0",
+          "file": "36VLCReSkin-1.0.0.zip",
+          "size": 68548,
+          "url": "https://github.com/36txXnxTrGXgSH/36VLCReSkin/releases/download/v1.0.0/36VLCReSkin-1.0.0.zip"
+        }
+      ]
+    },
     {
       "name": "36Note",
       "description": "Bloc-notes chiffré pour Android et Windows (Rust natif), synchronisés entre eux — en français, réalisé avec Claude",
@@ -8,7 +41,7 @@
       "topics": [],
       "url": "https://github.com/36txXnxTrGXgSH/36Note",
       "homepage": "https://36txxnxtrgxgsh.github.io/36Note/",
-      "updated": "2026-12-22T11:08:08Z",
+      "updated": "2026-12-22T12:25:15Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
@@ -16,10 +49,10 @@
       "files": [
         {
           "platform": "windows",
-          "tag": "windows-v0.1.6",
-          "file": "36Note-Setup-0.1.6.exe",
-          "size": 22566400,
-          "url": "https://github.com/36txXnxTrGXgSH/36Note/releases/download/windows-v0.1.6/36Note-Setup-0.1.6.exe"
+          "tag": "windows-v0.1.7",
+          "file": "36Note-Setup-0.1.7.exe",
+          "size": 22703104,
+          "url": "https://github.com/36txXnxTrGXgSH/36Note/releases/download/windows-v0.1.7/36Note-Setup-0.1.7.exe"
         },
         {
           "platform": "android",
