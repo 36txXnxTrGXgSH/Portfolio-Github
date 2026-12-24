@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T11:29:01Z",
+  "generated": "2026-12-24T11:29:01Z",
   "projects": [
     {
       "name": "36VLCReSkin",
@@ -19,7 +19,7 @@
       ],
       "url": "https://github.com/36txXnxTrGXgSH/36VLCReSkin",
       "homepage": "https://36txxnxtrgxgsh.github.io/36VLCReSkin/",
-      "updated": "2026-12-22T13:49:48Z",
+      "updated": "2026-12-24T00:28:16Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
@@ -27,10 +27,10 @@
       "files": [
         {
           "platform": null,
-          "tag": "v1.0.0",
-          "file": "36VLCReSkin-1.0.0.zip",
-          "size": 68548,
-          "url": "https://github.com/36txXnxTrGXgSH/36VLCReSkin/releases/download/v1.0.0/36VLCReSkin-1.0.0.zip"
+          "tag": "v1.1.0",
+          "file": "36VLCReSkin-1.1.0.zip",
+          "size": 71308,
+          "url": "https://github.com/36txXnxTrGXgSH/36VLCReSkin/releases/download/v1.1.0/36VLCReSkin-1.1.0.zip"
         }
       ]
     },
