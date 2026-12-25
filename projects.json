@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T11:29:01Z",
+  "generated": "2026-12-25T11:32:01Z",
   "projects": [
     {
       "name": "36VLCReSkin",
@@ -87,7 +87,7 @@
       "branch": "main",
       "stars": 0,
       "watchers": 0,
-      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Wallpapers/main/docs/images/01-accueil.png",
+      "image": null,
       "files": [
         {
           "platform": "windows",
@@ -115,7 +115,7 @@
       "branch": "main",
       "stars": 0,
       "watchers": 0,
-      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Screenlink/main/docs/images/01-accueil.png",
+      "image": null,
       "files": [
         {
           "platform": "windows",
@@ -151,7 +151,7 @@
       "branch": "main",
       "stars": 0,
       "watchers": 0,
-      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Board/main/docs/images/01-accueil.png",
+      "image": null,
       "files": [
         {
           "platform": "android",
@@ -185,7 +185,7 @@
       "branch": "main",
       "stars": 0,
       "watchers": 0,
-      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Frame/main/docs/images/01-accueil.png",
+      "image": null,
       "files": [
         {
           "platform": "windows",
