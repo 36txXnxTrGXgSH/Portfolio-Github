@@ -1,6 +1,40 @@
 {
-  "generated": "2026-12-25T11:32:01Z",
+  "generated": "2026-12-26T10:58:55Z",
   "projects": [
+    {
+      "name": "36Frame",
+      "description": "Liseuse d'images pour Windows inspirée de Picasa — la fenêtre épouse l'image, zoom fluide, Mosaïque Dossier, écran tactile (pincement, balayage), aperçu avant impression, GIF et WebP animés, images détourées. Sans compte ni réseau. En français, réalisé avec Claude.",
+      "language": "Python",
+      "topics": [
+        "french",
+        "gif",
+        "image-viewer",
+        "offline",
+        "photo-viewer",
+        "picasa",
+        "pyside6",
+        "python",
+        "touchscreen",
+        "webp",
+        "windows"
+      ],
+      "url": "https://github.com/36txXnxTrGXgSH/36Frame",
+      "homepage": "https://36txxnxtrgxgsh.github.io/36Frame/",
+      "updated": "2026-12-25T22:29:35Z",
+      "branch": "main",
+      "stars": 0,
+      "watchers": 1,
+      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Frame/main/docs/images/01-accueil.png",
+      "files": [
+        {
+          "platform": "windows",
+          "tag": "v1.3.0",
+          "file": "36Frame-Setup-1.3.0.exe",
+          "size": 23850132,
+          "url": "https://github.com/36txXnxTrGXgSH/36Frame/releases/download/v1.3.0/36Frame-Setup-1.3.0.exe"
+        }
+      ]
+    },
     {
       "name": "36VLCReSkin",
       "description": "Interface légère, transparente et tactile pour VLC sous Windows : utilise le moteur du VLC déjà installé. Barre flottante, gestes tactiles, sans compte ni statistiques. En français, réalisé avec Claude.",
@@ -87,7 +121,7 @@
       "branch": "main",
       "stars": 0,
       "watchers": 0,
-      "image": null,
+      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Wallpapers/main/docs/images/01-accueil.png",
       "files": [
         {
           "platform": "windows",
@@ -115,7 +149,7 @@
       "branch": "main",
       "stars": 0,
       "watchers": 0,
-      "image": null,
+      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Screenlink/main/docs/images/01-accueil.png",
       "files": [
         {
           "platform": "windows",
@@ -151,7 +185,7 @@
       "branch": "main",
       "stars": 0,
       "watchers": 0,
-      "image": null,
+      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Board/main/docs/images/01-accueil.png",
       "files": [
         {
           "platform": "android",
@@ -159,40 +193,6 @@
           "file": "36Board-1.15.apk",
           "size": 1789978,
           "url": "https://github.com/36txXnxTrGXgSH/36Board/releases/download/v1.15/36Board-1.15.apk"
-        }
-      ]
-    },
-    {
-      "name": "36Frame",
-      "description": "Liseuse d'images pour Windows inspirée de Picasa — la fenêtre épouse l'image, zoom fluide, Mosaïque Dossier, écran tactile (pincement, balayage), aperçu avant impression, GIF et WebP animés, images détourées. Sans compte ni réseau. En français, réalisé avec Claude.",
-      "language": "Python",
-      "topics": [
-        "french",
-        "gif",
-        "image-viewer",
-        "offline",
-        "photo-viewer",
-        "picasa",
-        "pyside6",
-        "python",
-        "touchscreen",
-        "webp",
-        "windows"
-      ],
-      "url": "https://github.com/36txXnxTrGXgSH/36Frame",
-      "homepage": "https://36txxnxtrgxgsh.github.io/36Frame/",
-      "updated": "2026-11-07T21:11:20Z",
-      "branch": "main",
-      "stars": 0,
-      "watchers": 0,
-      "image": null,
-      "files": [
-        {
-          "platform": "windows",
-          "tag": "v1.2.2",
-          "file": "36Frame-Setup-1.2.2.exe",
-          "size": 23751683,
-          "url": "https://github.com/36txXnxTrGXgSH/36Frame/releases/download/v1.2.2/36Frame-Setup-1.2.2.exe"
         }
       ]
     },
