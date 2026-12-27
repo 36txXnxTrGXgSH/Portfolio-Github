@@ -1,6 +1,41 @@
 {
-  "generated": "2026-12-26T10:58:55Z",
+  "generated": "2026-12-27T10:55:02Z",
   "projects": [
+    {
+      "name": "36MusicPC",
+      "description": "Lecteur et gestionnaire de musique pour Windows : animations 2D et 3D calées sur le morceau, jeux musicaux, extraits sans perte, table de mixage, mode tactile à molette. Sans compte ni connexion internet. En français, réalisé avec Claude.",
+      "language": "Rust",
+      "topics": [
+        "audio-player",
+        "egui",
+        "flac",
+        "french",
+        "music-player",
+        "music-visualizer",
+        "offline",
+        "rhythm-game",
+        "rust",
+        "touch",
+        "wgpu",
+        "windows"
+      ],
+      "url": "https://github.com/36txXnxTrGXgSH/36MusicPC",
+      "homepage": "https://36txxnxtrgxgsh.github.io/36MusicPC/",
+      "updated": "2026-12-27T10:54:17Z",
+      "branch": "main",
+      "stars": 0,
+      "watchers": 0,
+      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36MusicPC/main/docs/images/01-accueil.png",
+      "files": [
+        {
+          "platform": "windows",
+          "tag": "v1.4.1",
+          "file": "36MusicPC-1.4.1.msi",
+          "size": 12148736,
+          "url": "https://github.com/36txXnxTrGXgSH/36MusicPC/releases/download/v1.4.1/36MusicPC-1.4.1.msi"
+        }
+      ]
+    },
     {
       "name": "36Frame",
       "description": "Liseuse d'images pour Windows inspirée de Picasa — la fenêtre épouse l'image, zoom fluide, Mosaïque Dossier, écran tactile (pincement, balayage), aperçu avant impression, GIF et WebP animés, images détourées. Sans compte ni réseau. En français, réalisé avec Claude.",
