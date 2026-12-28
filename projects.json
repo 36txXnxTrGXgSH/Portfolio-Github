@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T10:55:02Z",
+  "generated": "2026-12-28T13:08:02Z",
   "projects": [
     {
       "name": "36MusicPC",
@@ -274,7 +274,7 @@
       ],
       "url": "https://github.com/36txXnxTrGXgSH/36Music",
       "homepage": "https://36txXnxTrGXgSH.github.io/36Music/",
-      "updated": "2026-10-20T05:08:20Z",
+      "updated": "2026-12-28T12:58:08Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
@@ -282,10 +282,10 @@
       "files": [
         {
           "platform": "android",
-          "tag": "v5.4",
-          "file": "36Music-5.4.apk",
-          "size": 3081731,
-          "url": "https://github.com/36txXnxTrGXgSH/36Music/releases/download/v5.4/36Music-5.4.apk"
+          "tag": "v6.2",
+          "file": "36Music-6.2.apk",
+          "size": 3245575,
+          "url": "https://github.com/36txXnxTrGXgSH/36Music/releases/download/v6.2/36Music-6.2.apk"
         }
       ]
     }
