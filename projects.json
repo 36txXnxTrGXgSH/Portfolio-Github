@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T13:59:29Z",
+  "generated": "2026-12-29T12:33:46Z",
   "projects": [
     {
       "name": "36MusicPC",
@@ -21,7 +21,7 @@
       ],
       "url": "https://github.com/36txXnxTrGXgSH/36MusicPC",
       "homepage": "https://36txxnxtrgxgsh.github.io/36MusicPC/",
-      "updated": "2026-12-27T10:54:17Z",
+      "updated": "2026-12-29T01:06:55Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
@@ -29,10 +29,10 @@
       "files": [
         {
           "platform": "windows",
-          "tag": "v1.4.1",
-          "file": "36MusicPC-1.4.1.msi",
-          "size": 12148736,
-          "url": "https://github.com/36txXnxTrGXgSH/36MusicPC/releases/download/v1.4.1/36MusicPC-1.4.1.msi"
+          "tag": "v1.7.0",
+          "file": "36MusicPC-1.7.0.msi",
+          "size": 12324864,
+          "url": "https://github.com/36txXnxTrGXgSH/36MusicPC/releases/download/v1.7.0/36MusicPC-1.7.0.msi"
         }
       ]
     },
@@ -55,7 +55,7 @@
       ],
       "url": "https://github.com/36txXnxTrGXgSH/36Frame",
       "homepage": "https://36txxnxtrgxgsh.github.io/36Frame/",
-      "updated": "2026-12-28T13:59:03Z",
+      "updated": "2026-12-29T01:07:09Z",
       "branch": "main",
       "stars": 0,
       "watchers": 1,
@@ -110,7 +110,7 @@
       "topics": [],
       "url": "https://github.com/36txXnxTrGXgSH/36Note",
       "homepage": "https://36txxnxtrgxgsh.github.io/36Note/",
-      "updated": "2026-12-28T13:59:00Z",
+      "updated": "2026-12-29T01:07:19Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
@@ -274,7 +274,7 @@
       ],
       "url": "https://github.com/36txXnxTrGXgSH/36Music",
       "homepage": "https://36txXnxTrGXgSH.github.io/36Music/",
-      "updated": "2026-12-28T13:58:58Z",
+      "updated": "2026-12-29T01:07:04Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
@@ -282,10 +282,10 @@
       "files": [
         {
           "platform": "android",
-          "tag": "v6.2",
-          "file": "36Music-6.2.apk",
-          "size": 3245575,
-          "url": "https://github.com/36txXnxTrGXgSH/36Music/releases/download/v6.2/36Music-6.2.apk"
+          "tag": "v6.3",
+          "file": "36Music-6.3.apk",
+          "size": 3261955,
+          "url": "https://github.com/36txXnxTrGXgSH/36Music/releases/download/v6.3/36Music-6.3.apk"
         }
       ]
     }
