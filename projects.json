@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T19:31:16Z",
+  "generated": "2026-12-31T12:20:29Z",
   "projects": [
     {
       "name": "36MusicPC",
@@ -21,7 +21,7 @@
       ],
       "url": "https://github.com/36txXnxTrGXgSH/36MusicPC",
       "homepage": "https://36txxnxtrgxgsh.github.io/36MusicPC/",
-      "updated": "2026-12-29T01:06:55Z",
+      "updated": "2026-12-31T11:27:55Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
@@ -29,10 +29,10 @@
       "files": [
         {
           "platform": "windows",
-          "tag": "v1.7.0",
-          "file": "36MusicPC-1.7.0.msi",
-          "size": 12324864,
-          "url": "https://github.com/36txXnxTrGXgSH/36MusicPC/releases/download/v1.7.0/36MusicPC-1.7.0.msi"
+          "tag": "v1.10.0",
+          "file": "36MusicPC-1.10.0.msi",
+          "size": 12759040,
+          "url": "https://github.com/36txXnxTrGXgSH/36MusicPC/releases/download/v1.10.0/36MusicPC-1.10.0.msi"
         }
       ]
     },
@@ -216,7 +216,7 @@
       ],
       "url": "https://github.com/36txXnxTrGXgSH/36Board",
       "homepage": "https://36txxnxtrgxgsh.github.io/36Board/",
-      "updated": "2026-12-28T13:58:56Z",
+      "updated": "2026-12-30T22:31:15Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
@@ -224,10 +224,10 @@
       "files": [
         {
           "platform": "android",
-          "tag": "v1.15",
-          "file": "36Board-1.15.apk",
-          "size": 1789978,
-          "url": "https://github.com/36txXnxTrGXgSH/36Board/releases/download/v1.15/36Board-1.15.apk"
+          "tag": "v1.16",
+          "file": "36Board-1.16.apk",
+          "size": 1830574,
+          "url": "https://github.com/36txXnxTrGXgSH/36Board/releases/download/v1.16/36Board-1.16.apk"
         }
       ]
     },
@@ -243,7 +243,7 @@
       ],
       "url": "https://github.com/36txXnxTrGXgSH/36FileManager",
       "homepage": "https://36txxnxtrgxgsh.github.io/36FileManager/",
-      "updated": "2026-12-28T13:58:54Z",
+      "updated": "2026-12-30T20:26:03Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
@@ -251,10 +251,10 @@
       "files": [
         {
           "platform": "android",
-          "tag": "v2.6.2",
-          "file": "36FileManager-2.6.2.apk",
-          "size": 17905690,
-          "url": "https://github.com/36txXnxTrGXgSH/36FileManager/releases/download/v2.6.2/36FileManager-2.6.2.apk"
+          "tag": "v2.7.0",
+          "file": "36FileManager-2.7.0.apk",
+          "size": 17995771,
+          "url": "https://github.com/36txXnxTrGXgSH/36FileManager/releases/download/v2.7.0/36FileManager-2.7.0.apk"
         }
       ]
     },
