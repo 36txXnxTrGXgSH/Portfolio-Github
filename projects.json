@@ -1,6 +1,37 @@
 {
-  "generated": "2027-01-01T12:50:21Z",
+  "generated": "2027-01-02T11:29:49Z",
   "projects": [
+    {
+      "name": "36Music",
+      "description": "Lecteur de musique local pour Android, piloté par une molette cliquable — FLAC, ALAC, Hi-Res, sans compte ni réseau. En français, réalisé avec Claude.",
+      "language": "GLSL",
+      "topics": [
+        "alac",
+        "android",
+        "flac",
+        "french",
+        "jetpack-compose",
+        "kotlin",
+        "music-player",
+        "offline"
+      ],
+      "url": "https://github.com/36txXnxTrGXgSH/36Music",
+      "homepage": "https://36txXnxTrGXgSH.github.io/36Music/",
+      "updated": "2027-01-02T03:57:41Z",
+      "branch": "main",
+      "stars": 0,
+      "watchers": 0,
+      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Music/main/docs/images/01-accueil.png",
+      "files": [
+        {
+          "platform": "android",
+          "tag": "v7.7",
+          "file": "36Music-7.7.apk",
+          "size": 5141704,
+          "url": "https://github.com/36txXnxTrGXgSH/36Music/releases/download/v7.7/36Music-7.7.apk"
+        }
+      ]
+    },
     {
       "name": "36Wallpapers",
       "description": "Fond d'écran animé pour Windows : vidéos, GIF, images et création de scènes animées, sur plusieurs écrans. Capture d'écran et replay (F9), pause intelligente, éditeur en direct, HDR10. Sans compte, utilisable hors ligne. En français, réalisé avec Claude.",
@@ -180,7 +211,7 @@
       ],
       "url": "https://github.com/36txXnxTrGXgSH/36Screenlink",
       "homepage": "https://36txxnxtrgxgsh.github.io/36Screenlink/",
-      "updated": "2026-12-13T09:58:31Z",
+      "updated": "2027-01-02T00:22:46Z",
       "branch": "main",
       "stars": 0,
       "watchers": 0,
@@ -188,17 +219,17 @@
       "files": [
         {
           "platform": "windows",
-          "tag": "v2.2.1",
+          "tag": "v2.3.0",
           "file": "36Screenlink-Setup.exe",
-          "size": 2328727,
-          "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.2.1/36Screenlink-Setup.exe"
+          "size": 2353458,
+          "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.3.0/36Screenlink-Setup.exe"
         },
         {
           "platform": "android",
-          "tag": "v2.2.1",
+          "tag": "v2.3.0",
           "file": "36Screenlink.apk",
-          "size": 139114,
-          "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.2.1/36Screenlink.apk"
+          "size": 161122,
+          "url": "https://github.com/36txXnxTrGXgSH/36Screenlink/releases/download/v2.3.0/36Screenlink.apk"
         }
       ]
     },
@@ -255,37 +286,6 @@
           "file": "36FileManager-2.7.0.apk",
           "size": 17995771,
           "url": "https://github.com/36txXnxTrGXgSH/36FileManager/releases/download/v2.7.0/36FileManager-2.7.0.apk"
-        }
-      ]
-    },
-    {
-      "name": "36Music",
-      "description": "Lecteur de musique local pour Android, piloté par une molette cliquable — FLAC, ALAC, Hi-Res, sans compte ni réseau. En français, réalisé avec Claude.",
-      "language": "Kotlin",
-      "topics": [
-        "alac",
-        "android",
-        "flac",
-        "french",
-        "jetpack-compose",
-        "kotlin",
-        "music-player",
-        "offline"
-      ],
-      "url": "https://github.com/36txXnxTrGXgSH/36Music",
-      "homepage": "https://36txXnxTrGXgSH.github.io/36Music/",
-      "updated": "2026-12-30T19:30:35Z",
-      "branch": "main",
-      "stars": 0,
-      "watchers": 0,
-      "image": "https://raw.githubusercontent.com/36txXnxTrGXgSH/36Music/main/docs/images/01-accueil.png",
-      "files": [
-        {
-          "platform": "android",
-          "tag": "v7.1",
-          "file": "36Music-7.1.apk",
-          "size": 3852751,
-          "url": "https://github.com/36txXnxTrGXgSH/36Music/releases/download/v7.1/36Music-7.1.apk"
         }
       ]
     }
